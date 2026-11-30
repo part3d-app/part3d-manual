@@ -16,13 +16,13 @@ You don't have to read this page to model. It describes what the Tools act on.
 
 - A Sketch turned into 3D by [Extrude](../../05-modeling/extrude/index.md) makes a solid.
 - Later Features change an existing solid: a Hole drills it, a Fillet rounds its edges, a Boolean joins or cuts solids with each other.
-- When a new solid overlaps an existing one, Tools such as Extrude can merge the two into one. Turn **Merge Solids** off to keep them separate.
+- When a new solid overlaps an existing one, Tools such as Extrude can join the two into one. Set **Result** to **New Solid** to keep them separate.
 
 A Document can hold any number of solids. Tap the layers icon in the top-right corner, then the Solids tab, to list them. There you can hide, rename, colour or delete a solid.
 
 ## Faces and edges
 
-A solid is made of **faces** (the flat or curved surfaces) and **edges** (where faces meet). Many Tools ask you to select them: an Extrude Cut or Fillet works on the faces and edges you pick, and you can start a new Sketch on any flat face.
+A solid is made of **faces** (the flat or curved surfaces) and **edges** (where faces meet). Many Tools ask you to select them: an Extrude with **Cut** or a Fillet works on the faces and edges you pick, and you can start a new Sketch on any flat face.
 
 ## What's next
 

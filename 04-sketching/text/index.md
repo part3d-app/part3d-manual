@@ -8,7 +8,7 @@ featurebase_id: "6297703"
 
 # Text
 
-Text adds lettering to a [Sketch](../../02-concepts/sketches/index.md). Each letter is a closed outline, so [Extrude](../../05-modeling/extrude/index.md) turns it into raised letters and Extrude Cut engraves it. The text stays editable: change the words, font or Cap Height later, and every Feature built on it is rebuilt.
+Text adds lettering to a [Sketch](../../02-concepts/sketches/index.md). Each letter is a closed outline, so [Extrude](../../05-modeling/extrude/index.md) turns it into raised letters, and Extrude with **Result** set to **Cut** engraves it. The text stays editable: change the words, font or Cap Height later, and every Feature built on it is rebuilt.
 
 ## When to use it
 
@@ -92,7 +92,7 @@ Each letter is its own Sketch Face, and so is each counter. To pick the letters,
 
   ![Raised letters on a plate](images/text-08-raised.png)
 
-- **Engraved letters:** do the same, and use **Extrude Cut** with a depth less than the plate's thickness.
+- **Engraved letters:** do the same, and use **Extrude** with **Result** set to **Cut** and a **Length** less than the plate's thickness.
 
   ![Letters engraved into a plate](images/text-09-engraved.png)
 
