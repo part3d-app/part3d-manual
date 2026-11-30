@@ -12,7 +12,7 @@ Extrude pushes a closed Sketch Face straight out from its sketch to make a solid
 
 ## When to use it
 
-Use Extrude for most first solids: any shape with straight walls whose outline you can draw in one sketch. It's also how you add a boss or a rib onto an existing solid. To cut material away instead, use Extrude Cut.
+Use Extrude for most first solids: any shape with straight walls whose outline you can draw in one sketch. It's also how you add a boss or a rib onto an existing solid. To cut material away instead, set **Result** to **Cut**.
 
 ## Create an Extrude
 
@@ -28,7 +28,7 @@ Use Extrude for most first solids: any shape with straight walls whose outline y
 
    ![Setting the Length on the numpad](images/extrude-03-set-length.png)
 
-4. Tap **More** to show **Direction** and **Merge Solids**. The defaults suit most cases.
+4. Leave **Result** on **Join**, and tap **More** to show **Direction**. The defaults suit most cases.
 
    ![More options open](images/extrude-04-options.png)
 
@@ -43,18 +43,21 @@ Use Extrude for most first solids: any shape with straight walls whose outline y
   - the right arrow (the default) grows it toward the side the sketch faces,
   - the left arrow grows it toward the opposite side,
   - the middle button grows it both ways, half of the **Length** on each side.
-- **Merge Solids** is on by default: if the new solid overlaps or touches an existing solid, the two are joined into one. Turn it off to always get a separate solid.
+- **Result** says what happens where the new shape meets existing solids:
+  - **Join** (the default) joins it to any solid it overlaps or touches,
+  - **New Solid** always keeps it a separate solid,
+  - **Cut** removes it from the solids it passes through instead, for pockets, slots and holes. With **Cut**, **End Condition** also offers **Through**, which cuts through every solid in the way.
 - The **Sketch Face** field shows how many faces are picked. Tap its **×** to clear them and pick again.
 
 > [!TIP]
-> With a keyboard, press **E** to open Extrude when no sketch is being edited.
+> With a keyboard, press **E** to open Extrude when no sketch is being edited, or **X** to open it with **Result** set to **Cut**.
 
 ## Common problems
 
 - **Tapping the sketch picks nothing:** the profile isn't closed. Edit the sketch and close every gap so its outline forms a loop, then open Extrude again.
 - **Apply stays greyed out:** pick at least one Sketch Face and make sure **Length** is more than zero.
 - **The solid grew the wrong way:** change **Direction** under **More**, or drag the blue arrow the other way.
-- **The new solid was joined to one you wanted to keep separate:** turn off **Merge Solids** under **More** and apply again.
+- **The new solid was joined to one you wanted to keep separate:** set **Result** to **New Solid** and apply again.
 
 > [!NOTE]
 > **On Mac:** click wherever this page says tap. To set **Length**, click the value and type the number; there is no numpad.
