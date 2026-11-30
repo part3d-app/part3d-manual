@@ -28,6 +28,17 @@ The **Documents** screen lists your Documents. Tap **New Document** to start an 
 > [!NOTE]
 > **On Mac:** press ⌘S to save.
 
+### On iPad
+
+The first time you save a Document, choose its name and where to keep it. Part3D starts in its **Part3D** folder in iCloud Drive if you use iCloud Drive, but you can pick any place in the Files app. Wherever you pick, the Document stays if you delete the app.
+
+Each Document shows where it is kept: a cloud for iCloud, a folder for a place you chose, an iPad for inside the app.
+
+> [!WARNING]
+> Documents kept inside the app, from before this version, are deleted along with the app. To keep one, open its **…** menu and choose **Move…**.
+
+If you edit the same Document in iCloud on two devices before they sync, Part3D keeps both. The other version appears as its own Document, with **(conflict)** after its name.
+
 ## What's next
 
 - [Sketches](../sketches/index.md) are where every solid starts.
