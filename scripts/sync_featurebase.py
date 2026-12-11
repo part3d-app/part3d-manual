@@ -26,7 +26,9 @@ import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RAW = "https://raw.githubusercontent.com/part3d-app/part3d-manual/main/"
+# Images by the pushed commit, not `main`: GitHub caches a `main` URL for 5 minutes, so a screenshot
+# replaced under the same name would reach Featurebase as the old one. Off CI, `main`.
+RAW = f"https://raw.githubusercontent.com/part3d-app/part3d-manual/{os.environ.get('GITHUB_SHA') or 'main'}/"
 ARTICLE_URL = "https://part3d.featurebase.app/en/help/articles/"
 API = "https://do.featurebase.app/v2/help_center"
 COLLECTION_FILE = "_collection.md"
