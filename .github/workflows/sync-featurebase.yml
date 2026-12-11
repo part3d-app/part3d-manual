@@ -1,0 +1,46 @@
+# Syncs the manual into Featurebase's Help Center, one way (ADR 0005 in the app repo).
+# On a push to main it syncs the pages whose text or images changed, and creates an article for
+# each new page, committing its id. Run it by hand to sync every page.
+name: Sync to Featurebase
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: featurebase-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Sync
+        env:
+          FEATUREBASE_API_KEY: ${{ secrets.FEATUREBASE_API_KEY }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python3 -I scripts/sync_featurebase.py --all
+          else
+            python3 -I scripts/sync_featurebase.py --changed-since "$BEFORE"
+          fi
+
+      # Also after a failure: articles created before it must keep their ids, or the next run duplicates them.
+      - name: Commit new article IDs
+        if: always()
+        run: |
+          if git diff --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Record the Featurebase IDs of new articles"
+          git pull --rebase
+          git push
