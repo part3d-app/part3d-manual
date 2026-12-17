@@ -3,6 +3,7 @@ title: Interface Tour
 description: What each part of the Editor is for, and where to find things.
 icon: 🗺️
 pro: false
+featurebase_id: "4114100"
 ---
 
 # Interface Tour

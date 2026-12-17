@@ -3,6 +3,7 @@ title: Fillet
 description: Round the edges of a solid with a radius you choose.
 icon: 🧱
 pro: false
+featurebase_id: "2246031"
 ---
 
 # Fillet
