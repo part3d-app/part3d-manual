@@ -43,7 +43,7 @@ Use Fillet (Sketch) to round the corners of an outline before you [Extrude](../.
 - When you pick several corners they share one size.
 - The **✕** in the bar cancels the Tool.
 
-The size stays on the Sketch as a dimension, such as **⌀16.00**. Tap it later to change the fillet. One **Undo** takes back the whole fillet, every corner included.
+The size stays on the Sketch as a dimension, such as **⌀16**. Tap it later to change the fillet. One **Undo** takes back the whole fillet, every corner included.
 
 ## Common problems
 

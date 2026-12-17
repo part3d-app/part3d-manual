@@ -24,7 +24,7 @@ Use Extrude for most first solids: any shape with straight walls whose outline y
 
    ![The Sketch Face to tap](images/extrude-02-select-face.png)
 
-3. Tap the **Length** value to open the numpad, enter `5`, and tap **Set 5.0 mm**. The preview grows to the new length.
+3. Tap the **Length** value to open the numpad, enter `5`, and tap **Set 5 mm**. The preview grows to the new length.
 
    ![Setting the Length on the numpad](images/extrude-03-set-length.png)
 

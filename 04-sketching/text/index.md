@@ -26,7 +26,7 @@ Use Text for part numbers, labels, name plates, signs, stamps and stencils. Text
 
    The point you tapped is the text's **anchor**. A dashed line from it, the **baseline**, is the line the letters sit on.
 
-3. Set **Cap Height**: how tall the capital letters are. Tap the value in the bar (it starts at 10.00 mm) and type a new one.
+3. Set **Cap Height**: how tall the capital letters are. Tap the value in the bar (it starts at 10 mm) and type a new one.
 
    ![Cap Height set to 15 mm](images/text-03-cap-height.png)
 

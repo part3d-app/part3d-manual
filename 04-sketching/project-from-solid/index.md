@@ -24,7 +24,7 @@ Use Project from Solid to position a new shape against an existing part: a boss 
 
    ![The Project from Solid step bar](images/project-from-solid-02-pick-edges.png)
 
-3. Tap the edges of the solid you want. A count shows how many you have picked.
+3. Tap the edges of the solid you want. If one is hidden behind another, tap **Unlock Camera** in the bar at the bottom and drag with one finger to turn the view. A count shows how many you have picked.
 
    ![Two edges picked](images/project-from-solid-03-edges-picked.png)
 
@@ -46,6 +46,7 @@ The projected edges stay in the Sketch until you delete them. If the solid chang
 
 ## Common problems
 
+- **The solid doesn't show at all:** Part3D hides the solids when you open a sketch again to edit it. Tap the layers icon in the top-right corner, then the Solids tab, and tap the solid's eye. In a new sketch the solids stay visible.
 - **The solid isn't offered:** a sketch only sees the solids built before it in the History. A solid made by a later Feature can't be projected. See [Features and the History](../../02-concepts/features-and-history/index.md).
 - **Apply is greyed out:** pick at least one edge or face first.
 - **A message says nothing could be projected:** the edges you picked don't project to a line, circle, arc, ellipse or point on this plane, for example an edge seen end-on. Pick other edges, or sketch on another plane.

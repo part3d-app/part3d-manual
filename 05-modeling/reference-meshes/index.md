@@ -8,7 +8,7 @@ featurebase_id: "6824118"
 
 # Reference Meshes
 
-An STL you import with **Import File** becomes a reference mesh: it is drawn see-through so you can model against it, and sketch Tools snap to its corners. It isn't a solid, so Features that reshape solids (Extrude Cut, Fillet, Boolean and the like) don't take it. It is listed under **Reference Meshes** in the Solids tab.
+An STL you import with **Import File** becomes a reference mesh: it is drawn see-through so you can model against it, and sketch Tools snap to its corners. It isn't a solid, so Features that reshape solids (Extrude with **Result** set to **Cut**, Fillet, Boolean and the like) don't take it. It is listed under **Reference Meshes** in the Solids tab.
 
 ## Place and copy it
 

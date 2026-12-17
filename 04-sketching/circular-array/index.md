@@ -19,11 +19,11 @@ Use Circular Array for a ring of holes, the spokes of a wheel or a gear's teeth.
 
 ## Make a Circular Array
 
-1. While you edit a sketch, tap the wrench icon at the top of the sidebar to show the sketch Tools, then tap **Circular Array**.
+1. While you edit a sketch, tap the wrench icon at the top of the sidebar to show the sketch Tools, then tap **Circular Array (Sketch)**.
 
    ![The Circular Array Tool in the sidebar](images/circular-array-01-open-tool.png)
 
-2. The step bar shows **Circular Array**, **Select entities**. Tap each shape to copy, then tap **Next**. If you picked them before opening the Tool, it skips this step.
+2. The step bar shows **Circular Array (Sketch)**, **Select entities**. Tap each shape to copy, then tap **Next**. If you picked them before opening the Tool, it skips this step.
 
    ![Selecting the shape to copy](images/circular-array-02-select-entities.png)
 
@@ -46,7 +46,7 @@ Use Circular Array for a ring of holes, the spokes of a wheel or a gear's teeth.
 - The handle at the center picks a different center. The handle on the other end of the arc changes the angle: drag it round the center.
 - The **✕** in the bar cancels the Tool.
 
-The copies are linked to the original by Constraints. To free a copy, select it, tap **⋯** and pick **Detach from Circular Array**.
+The copies are linked to the original by Constraints. To free a copy, select it, tap **⋯** and pick **Detach**.
 
 ## Change a Circular Array
 

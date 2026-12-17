@@ -45,15 +45,15 @@ A **Constraint** is a rule the sketch has to follow, like "this line is horizont
 
    ![Distance in the menu of the selected edge](images/getting-started-04-distance.png)
 
-2. A dimension shows the edge's current length. Tap the number to open the numpad, enter `60`, and tap **Set 60.0 mm**. The rectangle stretches to 60 mm.
+2. A dimension shows the edge's current length. Tap the number to open the numpad, enter `60`, and tap **Set 60 mm**. The rectangle stretches to 60 mm.
 
    ![Setting the length to 60 mm](images/getting-started-05-set-length.png)
 
-3. Do the same for the right edge: tap it, tap **⋯**, tap **Distance**, tap its number, enter `40`, and tap **Set 40.0 mm**.
+3. Do the same for the right edge: tap it, tap **⋯**, tap **Distance**, tap its number, enter `40`, and tap **Set 40 mm**.
 
 4. The rectangle is now exactly 60 × 40 mm. Tap **Finish Sketch** to finish the sketch.
 
-   ![The finished sketch, ready to apply](images/getting-started-06-apply-sketch.png)
+   ![The finished sketch and Finish Sketch](images/getting-started-06-finish-sketch.png)
 
 ## 4. Extrude it into a plate
 
@@ -61,7 +61,7 @@ A **Feature** is one modeling step, like an Extrude, a Hole or a Fillet. Each mo
 
 1. Drag with one finger to turn the view so you look at the sketch from an angle.
 2. In the sidebar, tap **Extrude**. The panel asks you to **Select Sketch Face**. Tap inside the rectangle; the field changes to **1 Sketch Face** and a blue preview appears.
-3. Tap the **Length** value, enter `5`, and tap **Set 5.0 mm**. The preview becomes a 5 mm plate.
+3. Tap the **Length** value, enter `5`, and tap **Set 5 mm**. The preview becomes a 5 mm plate.
 
    ![Extrude with a Length of 5 mm](images/getting-started-07-extrude.png)
 
@@ -81,7 +81,7 @@ A Hole drills through the solid at points you place in a sketch, so first sketch
 
 3. Turn the view so you see the plate from an angle again. The sidebar has two tabs: tap the wrench icon to show the **Tools** tab, then tap **Hole**.
 4. Tap the two points you drew. The field shows **2 Sketch Points**, and a blue arrow at each point shows which way it drills: down into the plate.
-5. Tap the **Diameter** value, enter `6`, and tap **Set 6.0 mm**.
+5. Tap the **Diameter** value, enter `6`, and tap **Set 6 mm**.
 
    ![The Hole panel with a 6 mm Diameter](images/getting-started-10-hole.png)
 
@@ -91,7 +91,7 @@ A Hole drills through the solid at points you place in a sketch, so first sketch
 
 1. Tap the pencil icon at the top of the sidebar to go back to the **Features** tab, then tap **Fillet**.
 2. The panel asks you to **Select Edges**. Tap the four short vertical edges at the corners of the plate. The field shows **4 Edges**.
-3. Tap the **Radius** value, enter `5`, and tap **Set 5.0 mm**. The preview shows the rounded corners.
+3. Tap the **Radius** value, enter `5`, and tap **Set 5 mm**. The preview shows the rounded corners.
 
    ![Fillet with four corner edges and a 5 mm Radius](images/getting-started-11-fillet.png)
 
@@ -106,7 +106,7 @@ The **History** is the list of your Features, in the order you added them. Part3
 
    ![Edit on the selected Extrude Feature](images/getting-started-12-history-edit.png)
 
-3. The Extrude panel opens with its settings, and the view shows the model as it was at that step. Tap the **Length** value, enter `10`, and tap **Set 10.0 mm**.
+3. The Extrude panel opens with its settings, and the view shows the model as it was at that step. Tap the **Length** value, enter `10`, and tap **Set 10 mm**.
 
    ![Changing the Length to 10 mm](images/getting-started-13-change-length.png)
 
@@ -116,14 +116,15 @@ The **History** is the list of your Features, in the order you added them. Part3
 
 ## 8. Export it as STL
 
-1. In the toolbar at the top, tap the export button (the square with an arrow pointing up) to open **Export as...**.
-2. Leave **All Solids** selected and tap **STL**.
+1. In the toolbar at the top, tap the export button (the square with an arrow pointing up) to open the Export dialog.
+2. Leave the plate selected, and **STL** as the format.
+3. Tap **Export STL…**.
 
-   ![STL in the Export as... dialog](images/getting-started-15-export-stl.png)
+   ![The Export dialog with STL selected](images/getting-started-15-export-stl.png)
 
-3. When the export finishes, the iPad share sheet opens. Tap **Save to Files** to keep the STL, or send it straight to another app. The file is named after the Document; tap **Untitled** in the toolbar to rename the Document before you export.
+4. When the export finishes, the iPad share sheet opens. Tap **Save to Files** to keep the STL, or send it straight to another app. The file is named after the Document; tap **Untitled** in the toolbar to rename the Document before you export.
 
-STL is free. **STEP** and **OBJ** need Pro, and with Pro the STL is exported at a finer resolution.
+STL is free at the **Coarse** resolution. The finer ones, **STEP** and **OBJ** need Pro.
 
 Your bracket is done. To keep working on it later, tap the save button (the floppy disk) in the toolbar, then type a name for it and tap **Save**.
 

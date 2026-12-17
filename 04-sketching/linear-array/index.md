@@ -19,11 +19,11 @@ Use Linear Array for a row of equal holes, teeth, slots or ribs. For copies arou
 
 ## Make a Linear Array
 
-1. While you edit a sketch, tap the wrench icon at the top of the sidebar to show the sketch Tools, then tap **Linear Array**.
+1. While you edit a sketch, tap the wrench icon at the top of the sidebar to show the sketch Tools, then tap **Linear Array (Sketch)**.
 
    ![The Linear Array Tool in the sidebar](images/linear-array-01-open-tool.png)
 
-2. The step bar appears at the top of the canvas: **Linear Array**, **Select entities**. Tap each shape to copy. A count shows how many you have picked, and tapping a picked shape again drops it. Then tap **Next**.
+2. The step bar appears at the top of the canvas: **Linear Array (Sketch)**, **Select entities**. Tap each shape to copy. A count shows how many you have picked, and tapping a picked shape again drops it. Then tap **Next**.
 
    ![Selecting the shapes to copy](images/linear-array-02-select-entities.png)
 
@@ -48,7 +48,7 @@ Use Linear Array for a row of equal holes, teeth, slots or ribs. For copies arou
 - The round handle past the last copy changes the spacing and the way the copies run: drag it along the line to space them further apart, or back past the original to run them the other way. Tap it to pick a different direction line.
 - The **✕** in the bar cancels the Tool without changing the Sketch.
 
-The copies are linked to the original by Constraints. To take a copy out of the pattern and move it freely, select it, tap **⋯** and pick **Detach from Linear Array**.
+The copies are linked to the original by Constraints. To take a copy out of the pattern and move it freely, select it, tap **⋯** and pick **Detach**.
 
 ## Change a Linear Array
 

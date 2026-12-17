@@ -44,7 +44,7 @@ Use Offset (Sketch) to make a wall's inner and outer outline, a clearance gap ar
 - **Flip side** is the round handle on the offset. Drag it to the other side of the original to switch sides.
 - The **✕** in the bar cancels the Tool.
 
-The distance stays on the Sketch as a named value, such as **Offset1 = 8.00**: tap it later to change the distance. The offset is linked: if you change the original, or the distance, the offset follows. To take it out of the link, select it, tap **⋯** and pick **Detach from Offset**. If a later change means the offset can't tell what it follows, use **Redefine Offset Source** to pick the chain again.
+The distance stays on the Sketch as a named value, such as **Offset1 = 8**: tap it later to change the distance. The offset is linked: if you change the original, or the distance, the offset follows. To take it out of the link, select it, tap **⋯** and pick **Detach**. If a later change means the offset can't tell what it follows, use **Redefine Offset Source** to pick the chain again.
 
 ## Common problems
 

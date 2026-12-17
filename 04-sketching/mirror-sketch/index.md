@@ -45,7 +45,7 @@ Use Mirror (Sketch) for symmetrical outlines: draw one half, mirror it across th
 
 Mirror (Sketch) has no values to set. The **✕** in the bar cancels the Tool.
 
-The mirror image is linked to the original by a Constraint: change the original and the copy follows. To free it, select it, tap **⋯** and pick **Detach from Mirror**.
+The mirror image is linked to the original by a Constraint: change the original and the copy follows. To free it, select it, tap **⋯** and pick **Detach**.
 
 ## Common problems
 

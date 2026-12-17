@@ -45,13 +45,20 @@ The view selector in the bar at the bottom of the screen shows a small cube with
 
    ![The view selector](images/navigating-01-view-selector.png)
 
-2. Tap **Iso**, **Top**, **Front** or **Right**. The camera moves to look at your model from there. The bar stays open, so you can try another view; tap anywhere else to close it.
+2. Tap **Iso**, **Top**, **Front** or **Right**. The camera moves to look at your model from there. Tap **Top**, **Front** or **Right** again to look from the opposite side. The bar stays open, so you can try another view; tap anywhere else to close it.
 
    ![The bar of views](images/navigating-02-view-list.png)
 
-The same bar has two switches after the views: **Ortho.** draws the model without perspective, so parallel edges stay parallel, and **Section** turns on the Section View.
+After the views, the same bar has four switches:
 
-The button in the top-right corner, **Toggle Shaded with Edges**, switches whether solids are drawn with their edges outlined.
+- **Ortho.** draws the model without perspective, so parallel edges stay parallel.
+- **1:1** shows the part at its real size on your screen.
+- **Shaded** fills in the faces of the solids. Turn it off to see only their edges.
+- **Section** turns on the Section View, which cuts the model open so you can look inside.
+
+## Fit to View
+
+Lost sight of your model? Tap **Fit to View** in the bar at the bottom. The camera zooms and pans until everything is on screen, without turning the view.
 
 ## Camera to Normal
 
