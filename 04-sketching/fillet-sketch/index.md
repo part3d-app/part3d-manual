@@ -13,7 +13,7 @@ featurebase_id: "0632745"
 
 Fillet (Sketch) rounds a corner where two lines meet in a [Sketch](../../02-concepts/sketches/index.md), replacing the sharp point with an arc.
 
-> Rounding edges of a solid? See Fillet.
+> Rounding edges of a solid? See [Fillet](../../05-modeling/fillet/index.md).
 
 ## When to use it
 

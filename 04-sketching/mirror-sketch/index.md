@@ -13,7 +13,7 @@ featurebase_id: "3497528"
 
 Mirror (Sketch) copies shapes in a [Sketch](../../02-concepts/sketches/index.md) as a mirror image across a line. The mirror image stays tied to the original.
 
-> Mirroring a solid? See Mirror.
+> Mirroring a solid? See [Mirror](../../05-modeling/mirror/index.md).
 
 ## When to use it
 
