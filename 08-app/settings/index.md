@@ -3,6 +3,7 @@ title: Settings
 description: Every setting in the Editor, what it changes, and its default.
 icon: ⚙️
 pro: false
+featurebase_id: "6787168"
 ---
 
 # Settings

@@ -3,6 +3,7 @@ title: Linear Array
 description: Repeat solids or Features in a row, or a grid, at a spacing and count you choose.
 icon: 🔢
 pro: true
+featurebase_id: "0100876"
 ---
 
 # Linear Array

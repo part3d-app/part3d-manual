@@ -3,6 +3,7 @@ title: Thread
 description: Cut an internal screw thread into a solid at the sketch points you choose.
 icon: 🔩
 pro: false
+featurebase_id: "5269014"
 ---
 
 # Thread

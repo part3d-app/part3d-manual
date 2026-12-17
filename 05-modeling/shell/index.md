@@ -3,6 +3,7 @@ title: Shell
 description: Hollow out a solid, leaving walls of an even thickness.
 icon: 📦
 pro: true
+featurebase_id: "2906901"
 ---
 
 # Shell

@@ -3,6 +3,7 @@ title: Slot
 description: Turn a line or a chain of lines and arcs into a slot with rounded ends.
 icon: 💊
 pro: false
+featurebase_id: "6372149"
 ---
 
 # Slot

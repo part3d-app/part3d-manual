@@ -3,6 +3,7 @@ title: Export and Send to Slicer
 description: Save your solids as STL, STEP or OBJ files, or send them to your slicer for printing.
 icon: 📤
 pro: false
+featurebase_id: "8059779"
 ---
 
 # Export and Send to Slicer

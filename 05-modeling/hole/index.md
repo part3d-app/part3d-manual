@@ -3,6 +3,7 @@ title: Hole
 description: Drill round holes into a solid at the sketch points you choose.
 icon: 🕳️
 pro: false
+featurebase_id: "5283885"
 ---
 
 # Hole

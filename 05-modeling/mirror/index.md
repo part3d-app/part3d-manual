@@ -3,6 +3,7 @@ title: Mirror
 description: Copy a solid as a mirror image across a plane or a face.
 icon: 🪞
 pro: true
+featurebase_id: "3229223"
 ---
 
 # Mirror

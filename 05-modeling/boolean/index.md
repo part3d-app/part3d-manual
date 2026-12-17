@@ -3,6 +3,7 @@ title: Boolean
 description: Combine, trim or intersect solids with Union, Intersection and Difference.
 icon: ➕
 pro: false
+featurebase_id: "2826631"
 ---
 
 # Boolean

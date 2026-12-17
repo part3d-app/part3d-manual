@@ -3,6 +3,7 @@ title: Transform
 description: Move, turn or scale a solid by exact amounts, or by dragging a gizmo.
 icon: 🧭
 pro: false
+featurebase_id: "9799522"
 ---
 
 # Transform

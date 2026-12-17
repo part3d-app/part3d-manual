@@ -3,6 +3,7 @@ title: Measure
 description: Read the length, area, distance, angle or volume of what you select.
 icon: 📐
 pro: false
+featurebase_id: "2800922"
 ---
 
 # Measure

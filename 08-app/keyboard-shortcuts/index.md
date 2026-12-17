@@ -3,6 +3,7 @@ title: Keyboard Shortcuts
 description: Every keyboard shortcut in Part3D, by area, on Mac and on iPad with a keyboard.
 icon: ⌨️
 pro: false
+featurebase_id: "1119203"
 ---
 
 # Keyboard Shortcuts

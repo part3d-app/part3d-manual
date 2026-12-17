@@ -3,6 +3,7 @@ title: Spline
 description: Draw a smooth curve in a Sketch, in one stroke or through points you tap.
 icon: 〰️
 pro: false
+featurebase_id: "6523295"
 ---
 
 # Spline

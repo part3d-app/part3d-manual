@@ -3,6 +3,7 @@ title: Face to SVG
 description: Save the outline of a flat face as an SVG file for laser cutting, CNC or drawings.
 icon: 📐
 pro: true
+featurebase_id: "8323516"
 ---
 
 # Face to SVG

@@ -3,6 +3,7 @@ title: Split Body
 description: Cut a solid into separate pieces at a plane or a face.
 icon: 🔪
 pro: false
+featurebase_id: "2722319"
 ---
 
 # Split Body

@@ -3,6 +3,7 @@ title: Gallery
 description: Find, open, sort, rename and organize your Documents.
 icon: 🗂️
 pro: false
+featurebase_id: "0592182"
 ---
 
 # Gallery

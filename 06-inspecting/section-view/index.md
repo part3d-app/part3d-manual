@@ -3,6 +3,7 @@ title: Section View
 description: Cut the model open with a plane so you can look inside.
 icon: 🔪
 pro: false
+featurebase_id: "4103600"
 ---
 
 # Section View

@@ -3,6 +3,7 @@ title: Clone
 description: Make a copy of a solid, set beside it or turned, that can follow the original.
 icon: 📑
 pro: false
+featurebase_id: "4957848"
 ---
 
 # Clone

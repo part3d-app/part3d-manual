@@ -3,6 +3,7 @@ title: Circular Array
 description: Repeat solids or Features around an axis, over a full turn or part of one.
 icon: 🔄
 pro: true
+featurebase_id: "7194711"
 ---
 
 # Circular Array

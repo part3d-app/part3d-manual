@@ -3,6 +3,7 @@ title: Part3D Pro
 description: What is free, what needs Pro, and how to buy, restore or manage it.
 icon: ⭐
 pro: false
+featurebase_id: "3975221"
 ---
 
 # Part3D Pro

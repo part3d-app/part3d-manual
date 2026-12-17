@@ -3,6 +3,7 @@ title: Construction Plane
 description: Add a plane at any height or angle, from a plane or a flat face, to sketch on.
 icon: ✈️
 pro: false
+featurebase_id: "3881295"
 ---
 
 # Construction Plane

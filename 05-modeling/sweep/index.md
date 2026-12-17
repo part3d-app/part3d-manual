@@ -3,6 +3,7 @@ title: Sweep
 description: Move a shape along a path to make a pipe, a rail or a handle.
 icon: 🪈
 pro: true
+featurebase_id: "6418111"
 ---
 
 # Sweep

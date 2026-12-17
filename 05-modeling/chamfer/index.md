@@ -3,6 +3,7 @@ title: Chamfer
 description: Cut a flat bevel along the edges of a solid.
 icon: 📐
 pro: false
+featurebase_id: "4146449"
 ---
 
 # Chamfer

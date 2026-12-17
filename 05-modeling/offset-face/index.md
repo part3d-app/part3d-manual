@@ -3,6 +3,7 @@ title: Offset Face
 description: Draw a smaller copy of a flat face inside it, to push, cut or mark out later.
 icon: ⬛
 pro: true
+featurebase_id: "2730527"
 ---
 
 # Offset Face

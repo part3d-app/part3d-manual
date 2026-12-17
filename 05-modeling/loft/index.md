@@ -3,6 +3,7 @@ title: Loft
 description: Join two or more shapes with a smooth solid that changes from one to the next.
 icon: 🔺
 pro: false
+featurebase_id: "4601569"
 ---
 
 # Loft
